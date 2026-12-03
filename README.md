@@ -146,6 +146,7 @@ It also protects specific odd details, unresolved tension, dated references, une
 | `hooks/deslop-session-start.py` | Optional hook. Applies the skill to a whole conversation. |
 | `hooks/install.py` | Turns that hook on and off. Never runs on its own. |
 | `tests/test_hooks.py` | `python3 tests/test_hooks.py`. No framework, no deps. |
+| `tests/test_clean_draft.py` | Live rewrite test. Run `python3 tests/test_clean_draft.py` with a signed-in Codex CLI. Use `--model MODEL` to select a model. It compares a clean release note byte for byte and checks a second edit with added filler. |
 | `.github/workflows/test.yml` | CI: tests on 3.9/3.11/3.13, prose check, manifest validation. |
 
 Reference files load on demand, so the skill stays cheap until you need a table.
