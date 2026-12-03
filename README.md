@@ -16,6 +16,8 @@ Most style guides assume you are writing. Deslop runs in two modes, because clea
 
 **Rewrite mode** puts four constraints ahead of every style rule: keep every claim, invent nothing, respect deliberate choices, and match the writer's voice. The rule that settles most edits is that a fact outranks a style rule. A rewrite that reads beautifully and lost a number has failed.
 
+Deslop leaves a clean file byte-for-byte identical. When it finds filler, it edits only the affected passage.
+
 That distinction matters more than it sounds. "Two items beat three" is good advice on your own draft and a data-loss bug on someone else's, where the third item may be a real fact.
 
 ## Install
@@ -146,6 +148,7 @@ It also protects specific odd details, unresolved tension, dated references, une
 | `hooks/deslop-session-start.py` | Optional hook. Applies the skill to a whole conversation. |
 | `hooks/install.py` | Turns that hook on and off. Never runs on its own. |
 | `tests/test_hooks.py` | `python3 tests/test_hooks.py`. No framework, no deps. |
+| `tests/test_clean_draft.py` | Live rewrite test. Run `python3 tests/test_clean_draft.py` with a signed-in Codex CLI. Use `--model MODEL` to select a model. It compares a clean release note byte for byte and checks a second edit with added filler. |
 | `.github/workflows/test.yml` | CI: tests on 3.9/3.11/3.13, prose check, manifest validation. |
 
 Reference files load on demand, so the skill stays cheap until you need a table.
