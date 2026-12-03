@@ -15,9 +15,9 @@ This skill names those habits and removes them. It works in two modes because re
 
 ## Pick a mode first
 
-**Draft mode.** Prose you are writing. Every rule below applies without exception. You own the text, so there is no claim to preserve and no voice to respect but your own.
+**Draft mode.** Use the rules below when composing new prose.
 
-**Rewrite mode.** Text someone else wrote. Four constraints bind before any style rule:
+**Rewrite mode.** Use this mode for an existing draft, including one you wrote earlier. Four constraints bind before any style rule:
 
 1. Keep every claim. A rewrite that loses a fact has failed, however clean it reads.
 2. Invent nothing. No fact, name, number, date, quote, or citation that the source did not supply. Fiction is the only exception.
@@ -25,6 +25,8 @@ This skill names those habits and removes them. It works in two modes because re
 4. Match the voice. If the writer supplied a sample, read it first and mirror its habits.
 
 The rule that settles most edits: **in rewrite mode, a fact outranks a style rule.** Never cut the third item in a list, a hedge, or a short sentence when cutting it removes information.
+
+Before editing, identify the exact passage and which rule it breaks in context. If the draft passes, return it verbatim. For a file, skip the write so every byte survives, including line endings and the final newline. If you find a defect, make the smallest edit that fixes it and preserve the surrounding text exactly. When a whole paragraph is filler, remove it and its separator.
 
 ## Rules
 
@@ -94,7 +96,7 @@ Word tables live in `references/words.md`. Worked before-and-after pairs live in
 
 **25. Stacked hedging.** One hedge is calibration. Three is evasion. *It could potentially be argued that this might have some effect.* Keep the hedge that carries real uncertainty and cut the rest.
 
-**26. Adverbs.** Cut them. Prefer a stronger verb. Keep an adverb that carries a claim: *the test failed intermittently* states a fact, so rewrite the sentence rather than delete the word.
+**26. Adverbs.** Cut adverbs that pad a sentence. Keep the writer's wording when the adverb conveys frequency, scope, or another fact. In *the test failed intermittently*, the adverb tells the reader how often the failure occurred.
 
 **27. Filler constructions.** *In order to* is *to*. *Due to the fact that* is *because*. *Has the ability to* is *can*. *At this point in time* is *now*. *It is important to note that* is nothing.
 
@@ -145,7 +147,7 @@ Word tables live in `references/words.md`. Worked before-and-after pairs live in
 
 ## Scoring
 
-Rate 1 to 10 on each. Below 35 out of 50, revise.
+Rate new prose and proposed edits from 1 to 10 on each dimension. Below 35 out of 50, revise. Skip scoring when an existing draft passes the rewrite review.
 
 | Dimension | Question |
 |---|---|
@@ -187,6 +189,6 @@ These carry the writer's voice. Keep them unless they damage the meaning.
 ## Returning the result
 
 - **Drafting.** Return the prose. No commentary.
-- **Pasted text.** Return the rewrite, then a short list of patterns you left in place and why.
+- **Pasted text.** Return a clean draft verbatim. After a rewrite, list any patterns you deliberately kept and why.
 - **A file.** Rewrite prose only. Leave code blocks, YAML frontmatter, data, and link targets untouched. Summarize afterward.
 - **Embedded.** When another task calls this skill for a commit message, PR body, or document, return the final text alone.

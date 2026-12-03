@@ -16,6 +16,8 @@ Most style guides assume you are writing. Deslop runs in two modes, because clea
 
 **Rewrite mode** puts four constraints ahead of every style rule: keep every claim, invent nothing, respect deliberate choices, and match the writer's voice. The rule that settles most edits is that a fact outranks a style rule. A rewrite that reads beautifully and lost a number has failed.
 
+Deslop leaves a clean file byte-for-byte identical. When it finds filler, it edits only the affected passage.
+
 That distinction matters more than it sounds. "Two items beat three" is good advice on your own draft and a data-loss bug on someone else's, where the third item may be a real fact.
 
 ## Install

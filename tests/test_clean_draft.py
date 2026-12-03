@@ -66,13 +66,11 @@ def main():
     # A runner that ignores every file would otherwise pass the clean case.
     filler = b"I hope this helps!"
     control = rewrite(source + b"\n" + filler + b"\n", model)
-    control_ok = filler.lower() not in control.lower() and all(
-        fact in control.lower() for fact in (b"invoice", b"currency", b"tax", b"1,000")
-    )
+    control_ok = control == source
     if control_ok:
-        print("Control: removed filler and retained the checked facts.")
+        print("Control: removing the filler restored the original bytes.")
     else:
-        print("Control failed: expected the filler to disappear and the checked facts to remain.")
+        print("Control failed: expected the original bytes after filler removal.")
     return 0 if identical and control_ok else 1
 
 
